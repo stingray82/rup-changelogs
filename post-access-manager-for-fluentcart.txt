@@ -1,0 +1,2 @@
+= 1.0.12 (1 March 2026) =
+* [New] Initial Plugin Release
