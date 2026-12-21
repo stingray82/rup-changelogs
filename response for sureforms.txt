@@ -1,3 +1,8 @@
+= 1.2.3 (21 December 2026) =
+* [Fix] Fixed Sure Forms compatibility issue in 2.14.7
+* [Fix] Fix issues with Form Confirmation (Response for Sureform) in the Free Plugins (2.14.7)
+* [New] First Update using UUPD and Stackless
+
 = 1.2.2 (21 October 2026) =
 * [Fix] Fixed SureForms custom post type lookup to restore form mappings.
 * [Fix] Fixed form selection dropdown not displaying existing SureForms forms.
