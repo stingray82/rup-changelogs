@@ -1,3 +1,6 @@
+= 1.2.2 (28 December 2026) =
+* [Fixed] Latest Version - BitForms
+
 = 1.2 (22 July 2025) =
 * [Improved] Updated SDK
 
