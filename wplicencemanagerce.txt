@@ -1,5 +1,84 @@
-= 0.5.1 (19 December 2026) =
-* [New] Add Pro Aim feature
-* [New] Add copy support
+= 0.5.4 (31 December 2026) =
+* [Improved] Updated the Pro purchase link to the official WP Licence Manager product page.
+* [Improved] Expanded the in-extension release log to include the complete development history.
+* [Info] No changes to existing vault data, Free or Pro features, or licence verification.
 
+= 0.5.3 (31 December 2026) =
+* [New] Prepared the first Chrome Web Store test release.
+* [Improved] Redesigned the release log with colour-coded New, Improved, Fixed, Removed and other change badges.
+* [Improved] Bundled release notes so the history can be read without an internet connection.
+* [Improved] Added a privacy policy link and clearer explanations of data handling during setup and Pro activation.
+* [Fixed] Improved tab handling when a page is closed while the toolbar indicator or badge is updating.
+* [Removed] Removed the background version checker and GitHub access permission. The Chrome Web Store manages extension updates.
 
+= 0.5.2 (31 December 2026) =
+* [New] Added a release history view using the Really Useful Plugins public changelog, with cached release notes.
+* [New] Added a lightweight version notification in the footer.
+* [Improved] Simplified the Pro activation flow by replacing the confirmation popup with a clear in-page disclosure.
+* [Improved] Moved technical licensing connection details into the copyable support report, keeping the product screen uncluttered.
+* [Improved] Retained confirmation for deactivation and local product-key removal.
+* [Removed] Removed the manual update-check button and direct update package downloads.
+
+= 0.5.1 (31 December 2026) =
+* [New] Added a local support log with recent licensing events, timestamps and error codes.
+* [New] Added a copyable support report and an option to clear the diagnostic log.
+* [Improved] Simplified the displayed installation identifier to a UUID without changing existing activations.
+* [Improved] Changed automatic Pro verification to approximately every three days.
+* [Improved] Added a warning after five consecutive failed scheduled checks and temporary Pro suspension after ten, with automatic recovery following successful verification.
+* [Improved] Manual rechecks no longer accelerate the scheduled failure counter.
+* [Info] Existing saved licences and backup access are preserved when verification is temporarily unavailable or Pro is suspended.
+
+= 0.5.0 (31 December 2026) =
+* [New] Introduced Free and Pro editions in a single extension.
+* [New] Added optional Pro product-key activation, verification and deactivation, with a persistent installation identifier.
+* [New] Added product status, expiry and activation-slot information, where provided by the licensing service.
+* [New] Added release notes and an optional authorised update-package download for early manual distribution.
+* [New] Added selective importing for the Free edition and clear prompts for Pro features.
+* [Security] Protected the purchased Pro key using separate device-local encryption.
+* [Improved] Preserved access to existing saved licences and backups after a downgrade; edition limits apply to expanding the vault.
+* [Info] Free supports up to ten licence entries, while Pro unlocks additional entries, values, activation locations and advanced workflow features.
+
+= 0.4.0 (30 December 2026) =
+* [New] Introduced a tabbed licence editor with General, Values, Locations and Testing sections.
+* [New] Added categories, tags, notes, recent-use information and licence cloning.
+* [New] Added capture-first Aim Mode to select a field on a page before assigning it to a licence, value and activation location.
+* [New] Added a read-only mapping tester to identify missing, duplicate or ambiguous form fields without filling or submitting the form.
+* [New] Added a configurable quick-fill keyboard shortcut for uniquely matched HTTPS pages with empty target fields.
+* [New] Added duplicate-aware import previews with options to skip, merge, replace matching records or keep all imports.
+* [New] Added configurable backup reminders and optional verification of completed encrypted backup downloads.
+* [Improved] Refined the compact licence list, navigation, search and filters.
+* [Improved] Extended JSON and CSV backup formats to preserve the new organisational information while retaining compatibility with earlier backups.
+
+= 0.3.1 (30 December 2026) =
+* [New] Added separate Clear all licences and Reset local vault actions in storage management.
+* [Security] Added two-step destructive-action confirmations, including a typed confirmation phrase and an opportunity to export an encrypted backup.
+* [Improved] Separated saved values from field mappings so adding a value no longer creates an unintended blank target.
+* [Fixed] Added validation for duplicate target selectors, mapped empty values and placeholder values.
+* [Fixed] Prevented stale confirmations from clearing or resetting a vault that has changed since the action was reviewed.
+
+= 0.3.0 (30 December 2026) =
+* [New] Added multiple activation locations for each licence entry.
+* [New] Added independently stored, reusable values such as licence keys, usernames, passwords and API keys.
+* [New] Added separate field mappings and optional activation controls for each location.
+* [New] Added a quick Add Page action to extend an existing licence to another activation page.
+* [Improved] Allowed the same saved value to be reused across different pages and different form-field selectors without duplicating the key.
+* [Improved] Updated import and backup handling to preserve multiple values and locations, including migration of older compatible JSON exports.
+
+= 0.2.0 (29 December 2026) =
+* [New] Added a yellow toolbar match indicator and matching-licence count in the icon tooltip.
+* [New] Added a direct Add Field action for existing licence entries.
+* [New] Added the option to keep the vault unlocked across browser restarts on a trusted browser profile.
+* [Security] Retained a manual Lock action that removes remembered access and requires the vault password to unlock again.
+* [New] Added a shortcut settings link to configure Chrome keyboard shortcuts.
+* [Improved] Introduced a more compact popup with adjustable width, improved licence cards, and refreshed light and dark themes.
+
+= 0.1.0 (29 December 2026) =
+* [New] Initial development release of WP Licence Manager.
+* [New] Added a password-protected, encrypted local vault for software licence keys and related configuration values.
+* [New] Added import support for compatible License Buddy JSON backups.
+* [New] Added licence search, favourites, editing, copying and optional vendor links.
+* [New] Added flexible URL matching and form-field selection using automatic detection or custom CSS selectors.
+* [New] Added Aim Mode for capturing a field selector or optional activation button directly from a page.
+* [New] Added explicit field filling with confirmation before unsafe overwrites or filling outside a matching location.
+* [New] Added encrypted JSON, plain JSON and CSV backup options.
+* [New] Added a toolbar popup, full vault manager, dark mode and configurable display width.
