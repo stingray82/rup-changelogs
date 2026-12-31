@@ -1,0 +1,5 @@
+= 0.5.1 (19 December 2026) =
+* [New] Add Pro Aim feature
+* [New] Add copy support
+
+
