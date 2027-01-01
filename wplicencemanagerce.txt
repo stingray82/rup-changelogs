@@ -1,3 +1,13 @@
+= 0.5.5 (1 January 2027) =
+* [Fixed] Allow partial licence fills when another mapped input is missing, hidden, disabled or already activated; available fields can still be filled.
+* [Improved] Preserve existing input values during normal Fill and Quick Fill by default, while retaining the explicit overwrite option for manual Fill.
+* [Fixed] Skip ambiguous, overlapping or invalid mappings and unavailable saved values individually rather than blocking independent valid targets. Conflicting automatic matches are never filled.
+* [Improved] Report filled and skipped fields clearly, including already populated inputs in the mapping tester. Quick Fill reports partial results for review.
+* [Security] Recheck mapped inputs during dynamic form changes and before a separately confirmed activation. Do not offer activation after an incomplete fill.
+* [Fixed] Corrected the official WP Licence Manager product-page and Pro purchase URL.
+* [Info] No changes to stored vault data, Free or Pro entitlements, licence checks or Chrome permissions.
+
+
 = 0.5.4 (31 December 2026) =
 * [Improved] Updated the Pro purchase link to the official WP Licence Manager product page.
 * [Improved] Expanded the in-extension release log to include the complete development history.
